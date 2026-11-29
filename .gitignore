@@ -30,6 +30,7 @@ htmlcov/
 
 # Generated card output
 output/
+test_*.png
 *.pdf
 
 # ── Secrets / local config ────────────────────────────────────
