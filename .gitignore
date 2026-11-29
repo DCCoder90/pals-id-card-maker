@@ -1,0 +1,48 @@
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+*.spec
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ── Member data (private – never commit) ──────────────────────
+# Membership rosters contain personal information.
+*.csv
+*.xlsx
+*.xls
+!examples/*.csv
+
+# Generated card output
+output/
+*.pdf
+
+# ── Secrets / local config ────────────────────────────────────
+.env
+.env.*
+*.local.json
+.claude/settings.local.json
+
+# ── Editors / OS ──────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*~
+Thumbs.db
+desktop.ini
+.DS_Store
